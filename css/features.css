@@ -1,0 +1,31 @@
+.features {
+  padding: 120px 0;
+}
+.features-list {
+  display: flex;
+  gap: 24px;
+  padding: 0;
+  margin: 0 auto;
+  list-style: none;
+  justify-content: center;
+}
+.features-item {
+  width: 264px;
+}
+.features-caption {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: #2e2f42;
+  margin-bottom: 8px;
+}
+.description {
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+}
