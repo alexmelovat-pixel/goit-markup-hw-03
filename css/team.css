@@ -22,7 +22,6 @@
   background-color: white;
   width: calc((100% - 24px * 3) / 4);
   border-radius: 0 0 4px 4px;
-  padding: 0px 0px 32px;
 }
 .team-image {
   display: block;
@@ -40,4 +39,7 @@
 }
 .team-description {
   text-align: center;
+}
+.team-content {
+  padding: 32px 16px;
 }

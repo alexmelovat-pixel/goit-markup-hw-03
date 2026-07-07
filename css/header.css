@@ -9,12 +9,14 @@
   color: #2e2f42;
   display: flex;
   align-items: center;
+  margin-right: 76px;
 }
 
 .logo-header .header-accent {
   color: #4d5ae5;
 }
 .header-nav-link {
+  display: inline-block;
   font-weight: 500;
   color: #2e2f42;
   padding: 24px 0;
@@ -29,12 +31,11 @@
 }
 
 .header {
-  padding: 24px 0;
   border-bottom: 1px solid #e7e9fc;
 }
 .header .container {
   display: flex;
-  justify-content: space-between;
+  align-items: center;
 }
 .header-nav-list {
   display: flex;
@@ -47,9 +48,8 @@
 }
 .header-address-link {
   padding: 24px 0;
+  display: inline-block;
 }
-.header-left {
-  display: flex;
-  align-items: center;
-  gap: 76px;
+.header address {
+  margin-left: auto;
 }
